@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node /Users/gregorybastin/Desktop/mobilis/screenshot.mjs http://localhost:3001/kontakt.html kontakt)",
+      "Bash(node /Users/gregorybastin/Desktop/mobilis/screenshot.mjs http://localhost:3001/standorte.html standorte)",
+      "Bash(node /Users/gregorybastin/Desktop/mobilis/screenshot.mjs http://localhost:3001/leistungen.html leistungen)",
+      "Bash(node:*)"
+    ]
+  }
+}

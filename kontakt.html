@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Termin anfragen — Mobilis Physio</title>
+  <meta name="description" content="Jetzt Termin für mobile Physiotherapie anfragen. Hausbesuch im Raum München für Privatpatienten. Antwort innerhalb von 24 Stunden.">
+  <link rel="canonical" href="https://www.mobilis-physio.de/kontakt">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="nav" role="navigation" aria-label="Hauptnavigation">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-name">Mobilis Physio</span>
+      <span class="nav__logo-tagline">Mobile Physiotherapie</span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="leistungen.html">Leistungen</a></li>
+      <li><a href="standorte.html">Standorte</a></li>
+      <li><a href="index.html#ablauf">Ablauf</a></li>
+      <li><a href="index.html#preise">Preise</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+    </ul>
+    <a href="kontakt.html" class="btn btn--primary nav__cta active">Termin anfragen</a>
+    <button class="nav__hamburger" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav__mobile-menu">
+      <a href="leistungen.html">Leistungen</a>
+      <a href="standorte.html">Standorte</a>
+      <a href="index.html#ablauf">Ablauf</a>
+      <a href="index.html#preise">Preise</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="kontakt.html" class="btn btn--primary">Termin anfragen</a>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       PAGE HERO
+       ============================================ -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="fade-in">
+        <h1>Jetzt Termin anfragen</h1>
+        <p>Wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="contact__grid">
+        <!-- Left — Form -->
+        <form class="contact-form fade-in" action="mailto:info@mobilis-physio.de" method="POST">
+          <div class="contact-form__row">
+            <input type="text" name="vorname" placeholder="Vorname" required>
+            <input type="text" name="nachname" placeholder="Nachname" required>
+          </div>
+
+          <div class="contact-form__row">
+            <input type="email" name="email" placeholder="E-Mail" required>
+            <input type="tel" name="telefon" placeholder="Telefon" required>
+          </div>
+
+          <input type="text" name="plz" placeholder="Postleitzahl" required>
+
+          <select name="therapie">
+            <option value="">Therapie auswählen (Optional)</option>
+            <option>Rehabilitation nach Operationen</option>
+            <option>Therapie bei Schmerzen</option>
+            <option>Behandlung bei eingeschränkter Mobilität</option>
+            <option>Rehabilitation nach Verletzungen</option>
+            <option>Therapie bei Schwindel und Gleichgewichtsstörungen</option>
+            <option>Nachsorge nach Reha-Aufenthalt</option>
+            <option>Sonstiges</option>
+          </select>
+
+          <fieldset>
+            <legend>Versicherungsstatus</legend>
+            <div class="radio-group">
+              <label class="radio-label">
+                <input type="radio" name="versicherung" value="privat" required>
+                Privatversichert
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="versicherung" value="selbstzahler">
+                Selbstzahler
+              </label>
+            </div>
+          </fieldset>
+
+          <textarea name="nachricht" placeholder="Ihre Nachricht (Optional)" rows="4"></textarea>
+
+          <label class="checkbox-label">
+            <input type="checkbox" required>
+            Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin einverstanden.
+          </label>
+
+          <button type="submit" class="btn btn--primary">Unverbindlich anfragen</button>
+        </form>
+
+        <!-- Right — Contact info -->
+        <div class="contact-info fade-in">
+          <span class="section-label">Oder kontaktieren Sie uns direkt</span>
+          <h3>Wir sind für Sie da.</h3>
+          <p>Sie erhalten innerhalb von 24 Stunden eine Antwort von uns.</p>
+
+          <div class="contact-info__item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            <span>info@mobilis-physio.de</span>
+          </div>
+
+          <div class="contact-info__item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+            <!-- À COMPLÉTER : Téléphone -->
+            <span>Wird in Kürze verfügbar</span>
+          </div>
+
+          <div class="contact-info__item">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>Im Raum München &amp; Umgebung</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">Mobilis Physio</div>
+          <p class="footer__brand-tagline">Mobile Physiotherapie für Privatpatienten</p>
+        </div>
+        <div>
+          <div class="footer__heading">Navigation</div>
+          <div class="footer__links">
+            <a href="leistungen.html">Leistungen</a>
+            <a href="standorte.html">Standorte</a>
+            <a href="index.html#ablauf">Ablauf</a>
+            <a href="index.html#preise">Preise</a>
+            <a href="index.html#faq">FAQ</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__heading">Kontakt</div>
+          <p class="footer__contact-item">info@mobilis-physio.de</p>
+          <p class="footer__contact-item"><!-- À COMPLÉTER : Téléphone --></p>
+          <p class="footer__contact-item">Im Raum München &amp; Umgebung</p>
+        </div>
+        <div>
+          <div class="footer__heading">Rechtliches</div>
+          <div class="footer__links">
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__copyright">© 2025 Mobilis Physio. Alle Rechte vorbehalten.</div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
