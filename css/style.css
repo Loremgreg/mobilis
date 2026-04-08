@@ -4,7 +4,7 @@
    ============================================ */
 
 /* --- Google Fonts --- */
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Instrument+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Instrument+Sans:wght@400;500;600;700&display=swap');
 
 /* ============================================
    1. DESIGN TOKENS
@@ -12,8 +12,8 @@
 
 :root {
   /* Primaires */
-  --color-primary:        #2A4A3C;
-  --color-primary-hover:  #3D6B5A;
+  --color-primary:        #690500;
+  --color-primary-hover:  #8B0700;
   --color-accent:         #C4A265;
   --color-accent-light:   #E8D5B0;
   --color-accent-dark:    #A8884F;
@@ -21,11 +21,11 @@
   /* Backgrounds */
   --color-bg:             #F5F0E8;
   --color-bg-alt:         #ECE6DA;
-  --color-bg-dark:        #2A4A3C;
+  --color-bg-dark:        #690500;
 
   /* Textes */
   --color-text-primary:   #1E1E1E;
-  --color-text-secondary: #5C5C5C;
+  --color-text-secondary: #2A2A2A;
   --color-text-light:     #F5F0E8;
 
   /* UI */
@@ -33,10 +33,10 @@
   --color-border:         #D9D0C0;
 
   /* Typographie */
-  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-display: 'Noto Serif', Georgia, serif;
   --font-body:    'Instrument Sans', sans-serif;
 
-  --text-hero:    clamp(2.8rem, 5vw, 4.8rem);
+  --text-hero:    clamp(3.2rem, 7.5vw, 7rem);
   --text-h2:      clamp(2rem, 3.5vw, 3.2rem);
   --text-h3:      clamp(1.3rem, 2vw, 1.6rem);
   --text-body:    1rem;
@@ -62,9 +62,9 @@
   --radius-lg:        16px;
 
   /* Ombres teintées */
-  --shadow-sm:        0 2px 8px rgba(42, 74, 60, 0.08);
-  --shadow-md:        0 8px 24px rgba(42, 74, 60, 0.12);
-  --shadow-lg:        0 16px 48px rgba(42, 74, 60, 0.16);
+  --shadow-sm:        0 2px 8px rgba(105, 5, 0, 0.08);
+  --shadow-md:        0 8px 24px rgba(105, 5, 0, 0.12);
+  --shadow-lg:        0 16px 48px rgba(105, 5, 0, 0.16);
 
   /* Transitions premium */
   --ease-premium:     cubic-bezier(0.4, 0, 0.2, 1);
@@ -106,17 +106,17 @@ h1, h2, h3 {
 
 h1 {
   font-size: var(--text-hero);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 h2 {
   font-size: var(--text-h2);
-  font-weight: 600;
+  font-weight: 400;
 }
 
 h3 {
   font-size: var(--text-h3);
-  font-weight: 600;
+  font-weight: 400;
 }
 
 p {
@@ -143,15 +143,14 @@ a {
   padding-bottom: var(--section-py);
 }
 
-/* Section label — editorial uppercase */
+/* Section label — H2 titre de section */
 .section-label {
-  font-family: var(--font-body);
-  font-size: var(--text-label);
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  color: var(--color-accent);
-  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+  margin-bottom: 1.5rem;
   display: block;
 }
 
@@ -176,7 +175,7 @@ a {
 .btn {
   font-family: var(--font-body);
   font-size: var(--text-small);
-  font-weight: 500;
+  font-weight: 700;
   padding: 14px 28px;
   border-radius: var(--radius-sm);
   cursor: pointer;
@@ -197,7 +196,7 @@ a {
 /* Primary */
 .btn--primary {
   background-color: var(--color-primary);
-  color: var(--color-text-light);
+  color: var(--color-white);
   border: 1px solid var(--color-primary);
 }
 
@@ -406,51 +405,137 @@ a {
    ============================================ */
 
 .hero {
-  padding-top: clamp(100px, 12vw, 160px);
-  padding-bottom: var(--section-py);
+  padding-top: clamp(110px, 14vw, 180px);
+  padding-bottom: 0;
   background-color: var(--color-bg);
+  overflow: hidden;
+  position: relative;
+  min-height: clamp(520px, 80vh, 820px);
+  display: flex;
+  align-items: center;
+}
+
+/* Cercles décoratifs */
+.hero__circle {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero__circle--1 {
+  width: clamp(300px, 40vw, 580px);
+  height: clamp(300px, 40vw, 580px);
+  right: -6vw;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(105, 5, 0, 0.055);
+}
+
+.hero__circle--2 {
+  width: clamp(200px, 28vw, 400px);
+  height: clamp(200px, 28vw, 400px);
+  right: 10vw;
+  top: 8%;
+  background-color: rgba(196, 162, 101, 0.07);
+}
+
+.hero__circle--3 {
+  width: clamp(120px, 16vw, 240px);
+  height: clamp(120px, 16vw, 240px);
+  right: 28vw;
+  bottom: 0;
+  background-color: rgba(105, 5, 0, 0.04);
 }
 
 .hero__grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: var(--gap-lg);
-  align-items: center;
+  gap: 0;
+  align-items: flex-end;
+  position: relative;
+  z-index: 2;
 }
 
 .hero__content {
-  max-width: 560px;
+  padding-bottom: clamp(60px, 8vw, 100px);
+  max-width: 620px;
+}
+
+/* H1 — massive editorial typography */
+.hero h1 {
+  font-size: clamp(2.8rem, 4.2vw, 5rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: var(--color-text-primary);
+  word-break: keep-all;
+  overflow-wrap: normal;
+}
+
+/* Second line of H1 — brand green */
+.hero h1 .hero__h1-line2 {
+  display: block;
+  color: var(--color-primary);
 }
 
 .hero__subtitle {
   font-family: var(--font-body);
-  font-size: 1.1rem;
+  font-size: clamp(1rem, 1.15vw, 1.1rem);
   color: var(--color-text-secondary);
-  line-height: var(--leading-loose);
-  max-width: 480px;
-  margin-top: 1.5rem;
+  line-height: 1.75;
+  max-width: 460px;
+  margin-top: clamp(1.5rem, 2.5vw, 2rem);
 }
 
 .hero__cta {
-  margin-top: 2.5rem;
+  margin-top: clamp(2rem, 3vw, 2.5rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
 }
 
+/* Wrapper image cutout — aligne en bas */
+.hero__image-wrap {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+/* Image cutout — format portrait allongé, fondu bas pour simuler cutout */
 .hero__image {
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  aspect-ratio: 4 / 5;
-  background-color: var(--color-bg-alt);
+  width: 100%;
+  max-width: clamp(260px, 38vw, 500px);
+  aspect-ratio: 3 / 4;
   position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  /* Override img-placeholder background */
+  background: linear-gradient(
+    160deg,
+    var(--color-bg-alt) 0%,
+    rgba(196, 162, 101, 0.18) 100%
+  );
 }
 
-/* Gradient overlay on placeholder */
+/* Override img-placeholder::before — on gère ici */
+.hero__image.img-placeholder::before {
+  background: none;
+}
+
+/* Dégradé bas — simule le fondu cutout transparent */
 .hero__image::after {
   content: '';
   position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(42, 74, 60, 0.15), transparent 50%);
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 35%;
+  background: linear-gradient(to top, var(--color-bg) 10%, transparent 100%);
   pointer-events: none;
+  z-index: 2;
 }
+
 
 /* ============================================
    7. CARDS
@@ -545,6 +630,13 @@ a {
    8. GRIDS
    ============================================ */
 
+/* 4 cards on one row */
+.grid-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap-md);
+}
+
 .grid-3 {
   display: grid;
   grid-template-columns: 1fr;
@@ -585,15 +677,17 @@ a {
   line-height: var(--leading-loose);
 }
 
-/* Separator with centered text */
+/* Separator with centered text — also used as h2 */
 .separator--text {
   display: flex;
   align-items: center;
   gap: var(--gap-md);
   margin: var(--gap-xl) 0;
-  color: var(--color-text-secondary);
-  font-size: var(--text-small);
-  font-weight: 500;
+  color: var(--color-text-primary);
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 600;
+  letter-spacing: -0.02em;
 }
 
 .separator--text::before,
@@ -636,7 +730,7 @@ a {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(42, 74, 60, 0.1), transparent 50%);
+  background: linear-gradient(to top, rgba(105, 5, 0, 0.1), transparent 50%);
 }
 
 .steps {
@@ -707,10 +801,21 @@ a {
   max-width: 480px;
 }
 
-.preise__text p {
+.preise__tag {
+  font-family: var(--font-body);
+  font-size: var(--text-small);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-accent);
+  margin-top: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.preise__text p:not(.preise__tag) {
   color: var(--color-text-secondary);
   line-height: var(--leading-loose);
-  margin-top: 1.5rem;
+  margin-top: 1rem;
 }
 
 .price-card {
@@ -1241,6 +1346,77 @@ a {
 }
 
 /* ============================================
+   19b. HERO ENTRANCE ANIMATIONS
+   ============================================ */
+
+@keyframes heroRevealUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroRevealLine {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes heroImageReveal {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+.hero h1 {
+  opacity: 0;
+  animation: heroRevealUp 0.9s var(--ease-premium) 0.2s forwards;
+}
+
+.hero__subtitle {
+  opacity: 0;
+  animation: heroRevealUp 0.8s var(--ease-premium) 0.4s forwards;
+}
+
+.hero__cta {
+  opacity: 0;
+  animation: heroRevealUp 0.8s var(--ease-premium) 0.55s forwards;
+}
+
+.hero__image-wrap {
+  opacity: 0;
+  animation: heroImageReveal 1s var(--ease-premium) 0.35s forwards;
+}
+
+.hero__circle--1 {
+  opacity: 0;
+  animation: heroRevealUp 1.2s var(--ease-premium) 0.1s forwards;
+}
+
+.hero__circle--2 {
+  opacity: 0;
+  animation: heroRevealUp 1.2s var(--ease-premium) 0.2s forwards;
+}
+
+.hero__circle--3 {
+  opacity: 0;
+  animation: heroRevealUp 1.2s var(--ease-premium) 0.3s forwards;
+}
+
+/* ============================================
    20. SCROLL ANIMATIONS
    ============================================ */
 
@@ -1290,7 +1466,7 @@ a {
   position: absolute;
   inset: 0;
   background: linear-gradient(135deg,
-    rgba(42, 74, 60, 0.05) 0%,
+    rgba(105, 5, 0, 0.05) 0%,
     rgba(196, 162, 101, 0.08) 100%
   );
 }
@@ -1308,6 +1484,11 @@ a {
    ============================================ */
 
 @media (min-width: 768px) {
+  /* grid-4 : 2 colonnes sur tablette */
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .grid-3 {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1318,6 +1499,8 @@ a {
 
   .hero__grid {
     grid-template-columns: 55% 45%;
+    align-items: flex-end;
+    gap: 0;
   }
 
   .ablauf__grid {
@@ -1360,6 +1543,11 @@ a {
     display: none;
   }
 
+  /* grid-4 : 4 colonnes sur desktop, 1 seule ligne */
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
   .grid-3 {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -1379,6 +1567,7 @@ a {
 
 @media (min-width: 1200px) {
   .hero__grid {
-    gap: var(--gap-xl);
+    gap: 0;
+    grid-template-columns: 58% 42%;
   }
 }

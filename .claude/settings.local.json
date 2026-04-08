@@ -4,7 +4,10 @@
       "Bash(node /Users/gregorybastin/Desktop/mobilis/screenshot.mjs http://localhost:3001/kontakt.html kontakt)",
       "Bash(node /Users/gregorybastin/Desktop/mobilis/screenshot.mjs http://localhost:3001/standorte.html standorte)",
       "Bash(node /Users/gregorybastin/Desktop/mobilis/screenshot.mjs http://localhost:3001/leistungen.html leistungen)",
-      "Bash(node:*)"
+      "Bash(node:*)",
+      "Bash(npx serve:*)",
+      "Bash('#vorteile')",
+      "Bash('#preise')"
     ]
   }
 }
